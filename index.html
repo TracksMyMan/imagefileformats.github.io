@@ -9,11 +9,11 @@
     <img id="test-image" src="big_building.gif" width="512" height="512">
     <script>
         const img = document.getElementById("test-image");
-        const initialTime = Date.now();
+        const initialTime = performance.now();
         const timeReport = document.createElement("p");
 
         const loadTime = function() {
-            const endTime = Date.now();
+            const endTime = performance.now();
             timeReport.textContent = endTime - initialTime + "ms";
         }
 
