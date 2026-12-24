@@ -6,20 +6,20 @@
 </head>
 <body>
 
-<img id="test-image" src="big_building.gif" width="512" height="512">
-<script>
-    const img = document.getElementById("test-image");
-    const initialTime = Date.now();
-    const timeReport = document.createElement("p");
+    <img id="test-image" src="big_building.gif" width="512" height="512">
+    <script>
+        const img = document.getElementById("test-image");
+        const initialTime = Date.now();
+        const timeReport = document.createElement("p");
 
-    const loadTime = function() {
-        const endTime = Date.now();
-        timeReport.textContent = endTime - initialTime + "ms";
-        img.src = "big_building.gif" + new Date.getTime();
-    }
+        const loadTime = function() {
+            const endTime = Date.now();
+            timeReport.textContent = endTime - initialTime + "ms";
+            img.src = "big_building.gif" + new Date.getTime();
+        }
 
-    img.addEventListener("load", loadTime);
-    document.body.appendChild(timeReport);
-</script>
+        img.addEventListener("load", loadTime);
+        document.body.appendChild(timeReport);
+    </script>
 </body>
 </html>
